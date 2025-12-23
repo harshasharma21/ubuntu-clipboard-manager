@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Clipboard Manager
+Comment=Keep a history of your clipboard
+Exec=python3 /path/to/your/clipboard.py
+Icon=edit-paste
+Terminal=false
+Categories=Utility;
+X-GNOME-Autostart-enabled=true
