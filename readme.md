@@ -1,17 +1,27 @@
-# Ubuntu Clipboard Manager (Python)
+# Ubuntu Clipboard Manager 🖱️📋
 
-A Windows 11 style clipboard manager (Win+V) for Linux Ubuntu. 
-It saves your last 10 copied texts and images.
+A lightweight and modern **clipboard manager for Ubuntu**, inspired by the Windows 11 **Win + V** clipboard history feature.  
+It stores your recent clipboard items (text & images) and lets you quickly reuse them to boost productivity.
 
-## Features
-- Stores History (Text & Images)
-- Visual Interface (Dark Mode)
-- Click to Copy
-- Hotkey: see at the top near battery icon.
+---
 
-## Installation
+## 🚀 Features
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/harshasharma21/ubuntu-clipboard-manager.git
-   cd ubuntu-clipboard-manager
+- 🔄 Stores last **10 clipboard items**
+- 📝 Supports **text and image** clipboard content
+- 🌙 **Dark mode–friendly** clean UI
+- 📋 **Click to copy** any previous item
+- 📌 Runs in the **system tray**
+- ⚡ Fast, simple, and lightweight
+
+---
+
+## 🛠️ Installation
+
+Clone the repository and run the installer:
+
+```bash
+git clone https://github.com/harshasharma21/ubuntu-clipboard-manager.git
+cd ubuntu-clipboard-manager
+chmod +x install.sh
+./install.sh
